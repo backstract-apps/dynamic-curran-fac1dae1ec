@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-curran-fac1dae1ec-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: dynamic-curran-fac1dae1ec
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
